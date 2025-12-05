@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bodyGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F5F5F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E8E8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="collarGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="buttonGradient">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#E0E0E0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0C0C0;stop-opacity:1" />
+    </radialGradient>
+    <filter id="shadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Mangas -->
+  <path d="M 50,120 Q 30,140 35,180 L 65,180 Q 70,150 80,120 Z" 
+        fill="url(#bodyGradient)" 
+        stroke="#333" 
+        stroke-width="1.5" 
+        filter="url(#shadow)"/>
+  
+  <path d="M 350,120 Q 370,140 365,180 L 335,180 Q 330,150 320,120 Z" 
+        fill="url(#bodyGradient)" 
+        stroke="#333" 
+        stroke-width="1.5" 
+        filter="url(#shadow)"/>
+  
+  <!-- Corpo -->
+  <path id="body" d="M 80,120 L 70,140 L 60,450 L 340,450 L 330,140 L 320,120 Z" 
+        fill="url(#bodyGradient)" 
+        stroke="#333" 
+        stroke-width="2" 
+        filter="url(#shadow)"/>
+  
+  <!-- Gola Polo -->
+  <path d="M 150,120 L 140,140 L 150,160 L 250,160 L 260,140 L 250,120 Z" 
+        fill="url(#collarGradient)" 
+        stroke="#222" 
+        stroke-width="1.5"/>
+  
+  <!-- Abertura da gola -->
+  <rect x="195" y="160" width="10" height="60" fill="url(#collarGradient)"/>
+  
+  <!-- Botões -->
+  <circle cx="200" cy="170" r="4" fill="url(#buttonGradient)" stroke="#999" stroke-width="0.5"/>
+  <circle cx="200" cy="190" r="4" fill="url(#buttonGradient)" stroke="#999" stroke-width="0.5"/>
+  <circle cx="200" cy="210" r="4" fill="url(#buttonGradient)" stroke="#999" stroke-width="0.5"/>
+  
+  <!-- Detalhes dos botões -->
+  <circle cx="200" cy="170" r="1.5" fill="none" stroke="#666" stroke-width="0.3"/>
+  <circle cx="200" cy="190" r="1.5" fill="none" stroke="#666" stroke-width="0.3"/>
+  <circle cx="200" cy="210" r="1.5" fill="none" stroke="#666" stroke-width="0.3"/>
+  
+  <!-- Costuras -->
+  <line x1="70" y1="145" x2="65" y2="445" stroke="#666" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.5"/>
+  <line x1="330" y1="145" x2="335" y2="445" stroke="#666" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.5"/>
+  <line x1="150" y1="125" x2="150" y2="155" stroke="#666" stroke-width="0.5" stroke-dasharray="1,1" opacity="0.4"/>
+  <line x1="250" y1="125" x2="250" y2="155" stroke="#666" stroke-width="0.5" stroke-dasharray="1,1" opacity="0.4"/>
+</svg>
